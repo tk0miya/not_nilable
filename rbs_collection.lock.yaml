@@ -6,7 +6,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: concurrent-ruby
@@ -14,7 +14,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: csv
@@ -22,7 +22,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: diff-lcs
@@ -30,7 +30,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: ffi
@@ -58,7 +58,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: listen
@@ -66,7 +66,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: logger
@@ -74,7 +74,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: monitor
@@ -90,7 +90,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: parser
@@ -98,7 +98,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: pp
@@ -118,7 +118,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rainbow
@@ -126,7 +126,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rake
@@ -134,7 +134,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: random-formatter
@@ -146,7 +146,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rbs
@@ -166,7 +166,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rubocop
@@ -174,7 +174,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rubocop-ast
@@ -182,7 +182,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rubocop-instance_variable_access
@@ -206,7 +206,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: securerandom
@@ -230,7 +230,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: tsort
@@ -242,7 +242,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: 4f0b7f0eeb14f833cad145d8b22444ec5cb7be4d
+    revision: c90650f0057fd3d8759d4c2e15363b730ff185e6
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: uri
